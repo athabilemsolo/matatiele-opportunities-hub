@@ -1,285 +1,203 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Matatiele Opportunities Hub: local jobs, bursaries, university applications and community opportunities.">
 <title>Matatiele Opportunities Hub</title>
-<meta name="description" content="Your local gateway to jobs, education and opportunities in Matatiele.">
-
 <style>
-* {
-  box-sizing: border-box;
+:root{--navy:#003365;--navy-deep:#002b59;--gold:#ffd52f;--blue:#0878df;--green:#16b52c;--purple:#7824b9;--orange:#f18a00;--ink:#062f59}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#e8f4fc;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{text-decoration:none}
+.site-header{height:auto;min-height:168px;padding:13px 18px 10px;color:#fff;text-align:center;background:linear-gradient(115deg,#07539b 0%,#003568 58%,#00264e 100%);position:relative;overflow:hidden}
+.brand{display:flex;align-items:center;justify-content:center;gap:14px}
+.brand-mark{width:112px;height:91px;flex:0 0 auto}
+.brand-title{font-size:clamp(30px,6.1vw,74px);line-height:.91;font-weight:800;letter-spacing:-2px;text-align:left}
+.brand-title span{display:block;color:var(--gold);font-size:.78em;letter-spacing:-1.5px;margin-left:35px}
+.tagline{font-size:clamp(14px,2.2vw,24px);font-style:italic;margin:9px 0 0}
+.hero{display:block;width:100%;height:clamp(225px,34.2vw,355px);object-fit:cover;object-position:center 52%}
+main{max-width:1100px;margin:0 auto;padding:0 9px 0}
+.actions{display:grid;gap:8px;margin-top:0}
+.action{display:grid;grid-template-columns:205px minmax(0,1fr) 270px;align-items:center;min-height:153px;padding:12px 18px;color:#fff;border-radius:27px;border:2px solid #ffffff80;box-shadow:0 4px 0 #062b5030,inset 0 2px 7px #ffffff50}
+.action.jobs{background:linear-gradient(105deg,#087be8,#0050a7)}
+.action.bursaries{background:linear-gradient(105deg,#28c62c,#07821b)}
+.action.universities{background:linear-gradient(105deg,#963bd0,#59129a)}
+.action.market{background:linear-gradient(105deg,#ff9b08,#dc6400)}
+.action-icon{height:112px;display:flex;align-items:center;justify-content:center;border-right:5px solid #fff;padding-right:15px}
+.action-icon svg{width:112px;height:100px;fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.action-copy{padding:0 18px 0 25px}
+.action-copy h2{font-size:clamp(27px,4vw,47px);line-height:1;margin:0 0 7px;font-weight:800;letter-spacing:.1px}
+.action-copy p{font-size:clamp(17px,2.25vw,26px);line-height:1.12;margin:0}
+.action-link{justify-self:center;display:inline-flex;align-items:center;justify-content:center;gap:15px;background:#fff;color:#073566;border-radius:42px;padding:17px 22px;min-width:235px;font-weight:800;font-size:clamp(16px,2.1vw,23px);box-shadow:0 2px 5px #001c3b25}
+.action-link b{font-size:1.55em;line-height:.7}
+.quick-links{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 4px}
+.quick-card{min-height:142px;padding:9px 7px 12px;border-radius:24px;background:linear-gradient(#fff,#eaf4fc);border:1px solid #cfdfed;box-shadow:0 4px 12px #002d5425;text-align:center;color:#06325e;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.quick-card svg{height:48px;width:48px;stroke:#073766;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:4px}
+.quick-card strong{font-size:clamp(16px,2.15vw,23px);line-height:1.05}
+.quick-card small{font-size:clamp(13px,1.7vw,18px);margin-top:4px}
+.contact{display:grid;grid-template-columns:150px minmax(0,1fr) 300px;align-items:center;gap:12px;background:linear-gradient(110deg,#064b8d,#002a55);color:#fff;padding:14px 20px 16px;border-bottom:8px solid var(--gold);position:relative}
+.contact-mark{height:100px;display:flex;align-items:center;justify-content:center;border-right:5px solid #fff}
+.contact-mark svg{width:78px;height:78px}
+.contact-copy h2{font-size:clamp(26px,3vw,36px);margin:0 0 5px}
+.contact-copy p{font-size:clamp(15px,1.9vw,21px);margin:0}
+.contact-actions{display:grid;gap:8px}
+.whatsapp,.channel{display:block;text-align:center;border-radius:35px;padding:13px 12px;font-size:clamp(14px,1.7vw,19px);font-weight:800}
+.whatsapp{background:#16bd32;color:#fff}
+.channel{background:#fff;color:#07502b}
+.motto{background:var(--navy-deep);color:#fff;text-align:center;padding:17px 8px 22px;font-family:Georgia,serif;font-size:clamp(22px,3.1vw,35px);font-style:italic;position:relative}
+.motto:before{content:"";display:block;height:10px;background:var(--gold);margin:-17px -8px 14px;clip-path:polygon(0 0,20% 75%,42% 12%,63% 80%,82% 18%,100% 55%,100% 100%,82% 60%,63% 100%,42% 38%,20% 100%,0 28%)}
+.extra{max-width:1080px;margin:20px auto;padding:20px;background:#fff;border-radius:16px;box-shadow:0 3px 12px #062f5914}
+.extra h2{margin:0 0 8px;color:var(--navy)}
+.extra p{line-height:1.5}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}
+.tile{display:block;background:#f3f8fd;border:1px solid #d4e3ef;border-radius:10px;padding:12px;color:#06427e;font-weight:bold}
+.tile small{display:block;color:#5b7186;font-weight:normal;margin-top:4px}
+.notice{padding:12px;background:#edf6ff;border-left:4px solid #0878df;border-radius:7px}
+footer{background:#00264e;color:#fff;text-align:center;padding:19px 10px;font-size:14px}
+footer a{color:#ffe16a}
+@media(max-width:700px){
+ .site-header{min-height:135px;padding:12px 8px 10px}
+ .brand{gap:7px}
+ .brand-mark{width:65px;height:61px}
+ .brand-title{font-size:clamp(26px,7.2vw,42px);letter-spacing:-1px}
+ .brand-title span{margin-left:13px;font-size:.75em;letter-spacing:-.7px}
+ .tagline{font-size:13px;margin-top:7px}
+ .hero{height:clamp(185px,49vw,280px)}
+ .action{grid-template-columns:76px minmax(0,1fr);min-height:118px;padding:10px 10px;border-radius:20px;gap:8px}
+ .action-icon{height:80px;padding-right:7px;border-right-width:3px}
+ .action-icon svg{width:62px;height:65px}
+ .action-copy{padding:0 4px 0 6px}
+ .action-copy h2{font-size:clamp(20px,5.1vw,29px);margin-bottom:5px}
+ .action-copy p{font-size:clamp(13px,3.5vw,16px)}
+ .action-link{grid-column:2;justify-self:start;min-width:0;padding:8px 13px;font-size:13px;margin:0 0 2px 6px;gap:8px}
+ .quick-links{gap:6px;margin:9px 0}
+ .quick-card{min-height:112px;border-radius:16px;padding:7px 4px}
+ .quick-card svg{width:34px;height:34px}
+ .quick-card strong{font-size:clamp(12px,3.2vw,16px)}
+ .quick-card small{font-size:11px}
+ .contact{grid-template-columns:54px 1fr;gap:9px;padding:12px}
+ .contact-mark{height:65px;border-right-width:3px}
+ .contact-mark svg{width:46px;height:46px}
+ .contact-copy h2{font-size:22px}
+ .contact-copy p{font-size:13px}
+ .contact-actions{grid-column:1/-1;grid-template-columns:1fr 1fr}
+ .whatsapp,.channel{font-size:12px;padding:11px 5px}
+ .motto{font-size:21px;padding-bottom:17px}
+ .extra{margin:14px 9px;padding:16px}
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f6f9;
-  color: #263238;
-}
-
-header {
-  background: #123b5d;
-  color: white;
-  padding: 20px 16px;
-  text-align: center;
-}
-
-header h1 {
-  margin: 0;
-  font-size: 25px;
-}
-
-header p {
-  margin: 8px 0 0;
-  font-size: 14px;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-  padding: 14px 10px;
-  background: white;
-}
-
-nav a {
-  color: #123b5d;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: bold;
-  padding: 8px;
-}
-
-.hero {
-  min-height: 260px;
-  padding: 55px 20px;
-  text-align: center;
-  color: white;
-  background: linear-gradient(135deg, #174c70, #397d82, #1c3c55);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-.hero h2 {
-  font-size: 30px;
-  margin: 0 0 12px;
-}
-
-.hero p {
-  font-size: 17px;
-  max-width: 550px;
-  line-height: 1.5;
-}
-
-.container {
-  width: 100%;
-  max-width: 900px;
-  margin: auto;
-  padding: 22px 16px;
-}
-
-.section-title {
-  text-align: center;
-  color: #123b5d;
-  margin-bottom: 20px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
-}
-
-.card {
-  padding: 25px 18px;
-  border-radius: 12px;
-  color: white;
-  text-align: center;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
-}
-
-.card h3 {
-  font-size: 23px;
-  margin: 0 0 10px;
-}
-
-.card p {
-  line-height: 1.5;
-}
-
-.card a {
-  display: inline-block;
-  background: white;
-  color: #263238;
-  text-decoration: none;
-  padding: 11px 20px;
-  border-radius: 7px;
-  font-weight: bold;
-  margin-top: 8px;
-}
-
-.jobs { background: #1674bd; }
-.universities { background: #26945b; }
-.bursaries { background: #7651a8; }
-.market { background: #e88a25; }
-
-.panel {
-  background: white;
-  padding: 20px;
-  border-radius: 10px;
-  margin-bottom: 18px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
-}
-
-.panel h3 {
-  color: #123b5d;
-  margin-top: 0;
-}
-
-.panel a {
-  display: block;
-  color: #1769aa;
-  text-decoration: none;
-  padding: 10px 0;
-  border-bottom: 1px solid #eee;
-}
-
-.panel a:last-child {
-  border-bottom: none;
-}
-
-.contact {
-  background: #e9f2f7;
-  padding: 25px 18px;
-  text-align: center;
-}
-
-.contact a {
-  display: inline-block;
-  background: #198754;
-  color: white;
-  padding: 13px 22px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-footer {
-  background: #123b5d;
-  color: white;
-  text-align: center;
-  padding: 22px 15px;
-  line-height: 1.6;
-}
-
-@media (min-width: 650px) {
-  .cards {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  header h1 {
-    font-size: 30px;
-  }
-}
+@media(max-width:380px){.action{grid-template-columns:62px 1fr}.action-icon svg{width:51px}.quick-card strong{font-size:11px}.quick-card small{font-size:10px}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <h1>Matatiele Opportunities Hub</h1>
-  <p>Your local gateway to jobs, education and opportunities</p>
+<header class="site-header">
+ <div class="brand">
+  <svg class="brand-mark" viewBox="0 0 120 95" aria-hidden="true">
+   <circle cx="87" cy="22" r="19" fill="#ffd52f"/>
+   <path d="M5 83 39 35 53 53 70 17 114 83Z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+   <path d="m25 56 13 2 9-12 10 15M62 40l9-2 8-12 10 21" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+  </svg>
+  <div class="brand-title">Matatiele<span>Opportunities Hub</span></div>
+ </div>
+ <p class="tagline">Your local gateway to jobs, education and opportunities</p>
 </header>
 
-<nav>
-  <a href="#home">Home</a>
-  <a href="#jobs">Jobs</a>
-  <a href="#universities">University Applications</a>
-  <a href="#bursaries">Bursaries</a>
-  <a href="#market">Buy & Sell</a>
-  <a href="#contact">Contact Us</a>
-</nav>
+<img class="hero" src="matatiele-town.jpg" alt="Matatiele town and its surrounding mountains">
 
-<section class="hero" id="home">
-  <h2>Welcome to Matatiele!</h2>
-  <p>Discover opportunities, build your future and take the next step towards success.</p>
-</section>
+<main>
+ <section class="actions" aria-label="Opportunities">
+  <article class="action jobs" id="jobs">
+   <div class="action-icon"><svg viewBox="0 0 120 100"><rect x="10" y="31" width="100" height="62" rx="7"/><path d="M42 31V17a7 7 0 0 1 7-7h22a7 7 0 0 1 7 7v14M10 52h100M54 52v13h12V52"/></svg></div>
+   <div class="action-copy"><h2>JOBS</h2><p>Find job opportunities<br>in Matatiele and beyond.</p></div>
+   <a class="action-link" href="#latest-jobs">Browse Jobs <b>›</b></a>
+  </article>
+  <article class="action bursaries" id="bursaries">
+   <div class="action-icon"><svg viewBox="0 0 120 100"><path d="m5 35 55-25 55 25-55 25Z"/><path d="M25 47v29c19 17 51 17 70 0V47M111 38v37M111 75l-7 12h14Z"/></svg></div>
+   <div class="action-copy"><h2>BURSARIES</h2><p>Discover funding opportunities<br>to support your studies.</p></div>
+   <a class="action-link" href="#bursary-links">Explore Bursaries <b>›</b></a>
+  </article>
+  <article class="action universities" id="universities">
+   <div class="action-icon"><svg viewBox="0 0 120 100"><path d="m8 29 52-21 52 21ZM15 88h90M22 35v48M43 35v48M77 35v48M98 35v48M10 94h100"/></svg></div>
+   <div class="action-copy"><h2>UNIVERSITY APPLICATIONS</h2><p>Get information and links<br>to apply at universities.</p></div>
+   <a class="action-link" href="#university-links">View Universities <b>›</b></a>
+  </article>
+  <article class="action market" id="buy-sell">
+   <div class="action-icon"><svg viewBox="0 0 120 100"><path d="M8 12h13l10 55h67l12-39H27M37 82a6 6 0 1 0 0 .1M91 82a6 6 0 1 0 0 .1M35 48h68M48 28v20M70 28v20M91 28v20"/></svg></div>
+   <div class="action-copy"><h2>BUY &amp; SELL</h2><p>Buy or sell items in Matatiele.</p></div>
+   <a class="action-link" href="https://wa.me/27730903461?text=Hello%2C%20I%20would%20like%20to%20post%20an%20item%20on%20Matatiele%20Opportunities%20Hub." target="_blank" rel="noopener">Post an Item <b>›</b></a>
+  </article>
+ </section>
 
-<main class="container">
+ <section class="quick-links">
+  <a class="quick-card" href="#latest-jobs">
+   <svg viewBox="0 0 60 60"><path d="M12 27h27l11-9v30l-11-9H12Z"/><path d="m20 39 5 14h10l-5-14M50 23l6-5M50 43l6 5"/></svg>
+   <strong>Latest Job<br>Opportunities</strong><small>Stay updated!</small>
+  </a>
+  <a class="quick-card" href="#university-links">
+   <svg viewBox="0 0 60 60"><path d="m30 5 7 16 18 2-13 12 4 18-16-9-16 9 4-18L5 23l18-2Z"/></svg>
+   <strong>Top University<br>Links</strong><small>Find your dream university.</small>
+  </a>
+  <a class="quick-card" href="#quick-links">
+   <svg viewBox="0 0 60 60"><path d="M24 36 18 42a11 11 0 0 1-16-16l12-12a11 11 0 0 1 16 0M36 24l6-6a11 11 0 0 1 16 16L46 46a11 11 0 0 1-16 0M20 40l20-20"/></svg>
+   <strong>Quick Links</strong><small>Useful links for you.</small>
+  </a>
+ </section>
 
-  <h2 class="section-title">Explore Opportunities</h2>
-
-  <section class="cards">
-
-    <div class="card jobs" id="jobs">
-      <h3>Jobs</h3>
-      <p>Find job opportunities and take the next step in your career.</p>
-      <a href="https://www.careers24.com/">Browse Jobs</a>
-    </div>
-
-    <div class="card universities" id="universities">
-      <h3>University Applications</h3>
-      <p>Find information and links to universities and applications.</p>
-      <a href="https://www.dhet.gov.za/">Explore Universities</a>
-    </div>
-
-    <div class="card bursaries" id="bursaries">
-      <h3>Bursaries</h3>
-      <p>Discover funding opportunities to support your studies.</p>
-      <a href="https://www.nsfas.org.za/">Explore Bursaries</a>
-    </div>
-
-    <div class="card market" id="market">
-      <h3>Buy & Sell</h3>
-      <p>Want to advertise an item? Contact us to submit your listing.</p>
-      <a href="https://wa.me/27730903461?text=Hello%2C%20I%20would%20like%20to%20submit%20a%20Buy%20and%20Sell%20advert.">Post an Item</a>
-    </div>
-
-  </section>
-
-  <h2 class="section-title">Useful Information</h2>
-
-  <section class="panel">
-    <h3>Latest Job Opportunities</h3>
-    <p>Check these websites for employment opportunities.</p>
-    <a href="https://www.dpsa.gov.za/">Government Vacancies</a>
-    <a href="https://www.careers24.com/">Careers24 Job Listings</a>
-  </section>
-
-  <section class="panel">
-    <h3>Top University Links</h3>
-    <a href="https://www.uct.ac.za/">University of Cape Town</a>
-    <a href="https://www.uj.ac.za/">University of Johannesburg</a>
-    <a href="https://www.unisa.ac.za/">University of South Africa</a>
-  </section>
-
-  <section class="panel">
-    <h3>Quick Links</h3>
-    <a href="https://www.nsfas.org.za/">NSFAS</a>
-    <a href="https://www.dhet.gov.za/">Department of Higher Education</a>
-  </section>
-
+ <section class="contact" id="contact">
+  <div class="contact-mark">
+   <svg viewBox="0 0 64 64" aria-label="WhatsApp">
+    <circle cx="31" cy="29" r="25" fill="#18bd42" stroke="#fff" stroke-width="4"/>
+    <path d="M18 49 13 59l13-5" fill="#18bd42" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M22 17c-3 2-5 6-4 11 2 9 12 17 21 17 4 0 7-3 8-6l-9-5-5 5c-5-2-8-5-10-10l4-4-5-8Z" fill="#fff"/>
+   </svg>
+  </div>
+  <div class="contact-copy"><h2>Contact Us</h2><p>Have an opportunity or need assistance?</p></div>
+  <div class="contact-actions">
+   <a class="whatsapp" href="https://wa.me/27730903461" target="_blank" rel="noopener">Chat on WhatsApp&nbsp; ❯</a>
+   <a class="channel" href="https://whatsapp.com/channel/0029VbE0mfEJ93wMFaOOei1q" target="_blank" rel="noopener">Follow our WhatsApp Channel</a>
+  </div>
+ </section>
 </main>
 
-<section class="contact" id="contact">
-  <h2>Contact Matatiele Opportunities Hub</h2>
-  <p>Have an opportunity or an item to advertise?</p>
-  <a href="https://wa.me/27730903461">Contact Us on WhatsApp</a>
+<div class="motto">— &nbsp; Together, we build a stronger Matatiele! &nbsp; —</div>
+
+<section class="extra" id="latest-jobs">
+ <h2>Latest Job Opportunities</h2>
+ <p>We share new vacancies and opportunities as they become available. Follow our WhatsApp Channel for updates.</p>
+ <div class="notice"><strong>Application reminder:</strong> Check the requirements and closing date, and apply using the official instructions in each advert.</div>
+ <div class="tiles" style="margin-top:12px">
+  <a class="tile" href="https://www.careers24.com/" target="_blank" rel="noopener">Careers24<small>Search job vacancies</small></a>
+  <a class="tile" href="https://www.careerjunction.co.za/" target="_blank" rel="noopener">CareerJunction<small>Search jobs and learnerships</small></a>
+  <a class="tile" href="https://www.dpsa.gov.za/" target="_blank" rel="noopener">DPSA<small>Public service vacancies</small></a>
+ </div>
 </section>
-
+<section class="extra" id="bursary-links">
+ <h2>Bursaries</h2><p>Check official funding websites for current application dates and requirements.</p>
+ <div class="tiles"><a class="tile" href="https://www.nsfas.org.za/" target="_blank" rel="noopener">NSFAS<small>Official student funding information</small></a></div>
+</section>
+<section class="extra" id="university-links">
+ <h2>University Application Links</h2><p>Choose a university to visit its official website and check application information.</p>
+ <div class="tiles" id="university-list"></div>
+</section>
+<section class="extra" id="quick-links">
+ <h2>Quick Links</h2><div class="tiles">
+  <a class="tile" href="https://www.nsfas.org.za/" target="_blank" rel="noopener">NSFAS<small>Student funding</small></a>
+  <a class="tile" href="https://www.dpsa.gov.za/" target="_blank" rel="noopener">DPSA<small>Government vacancies</small></a>
+  <a class="tile" href="https://www.careers24.com/" target="_blank" rel="noopener">Careers24<small>Job search</small></a>
+  <a class="tile" href="https://whatsapp.com/channel/0029VbE0mfEJ93wMFaOOei1q" target="_blank" rel="noopener">WhatsApp Channel<small>Follow opportunity updates</small></a>
+ </div>
+</section>
 <footer>
-  <p><strong>Matatiele Opportunities Hub</strong></p>
-  <p>Together, we build a stronger Matatiele!</p>
+ <strong>Matatiele Opportunities Hub</strong><br>
+ Your local gateway to jobs, education and opportunities.<br><br>
+ <a href="https://whatsapp.com/channel/0029VbE0mfEJ93wMFaOOei1q" target="_blank" rel="noopener">Follow our WhatsApp Channel</a><br><br>
+ Together, we build a stronger Matatiele!
 </footer>
-
+<script>
+const universities=[
+["Cape Peninsula University of Technology","https://www.cput.ac.za/"],["Central University of Technology","https://www.cut.ac.za/"],["Durban University of Technology","https://www.dut.ac.za/"],["Mangosuthu University of Technology","https://www.mut.ac.za/"],["Nelson Mandela University","https://www.mandela.ac.za/"],["North-West University","https://www.nwu.ac.za/"],["Rhodes University","https://www.ru.ac.za/"],["Sol Plaatje University","https://www.spu.ac.za/"],["Stellenbosch University","https://www.sun.ac.za/"],["Tshwane University of Technology","https://www.tut.ac.za/"],["University of Cape Town","https://www.uct.ac.za/"],["University of Fort Hare","https://www.ufh.ac.za/"],["University of the Free State","https://www.ufs.ac.za/"],["University of Johannesburg","https://www.uj.ac.za/"],["University of KwaZulu-Natal","https://www.ukzn.ac.za/"],["University of Limpopo","https://www.ul.ac.za/"],["University of Mpumalanga","https://www.ump.ac.za/"],["University of Pretoria","https://www.up.ac.za/"],["University of South Africa (UNISA)","https://www.unisa.ac.za/"],["University of the Western Cape","https://www.uwc.ac.za/"],["University of the Witwatersrand","https://www.wits.ac.za/"],["University of Venda","https://www.univen.ac.za/"],["University of Zululand","https://www.unizulu.ac.za/"],["Vaal University of Technology","https://www.vut.ac.za/"],["Walter Sisulu University","https://www.wsu.ac.za/"]];
+document.getElementById("university-list").innerHTML=universities.map(([n,u])=>`<a class="tile" href="${u}" target="_blank" rel="noopener">${n}<small>Official website ↗</small></a>`).join("");
+</script>
 </body>
 </html>
