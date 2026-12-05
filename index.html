@@ -3,208 +3,49 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Matatiele Opportunities Hub — jobs, learnerships, university applications, NSFAS help, local businesses and community.">
 <title>Matatiele Opportunities Hub</title>
+<meta name="description" content="Your local gateway to jobs, education and opportunities.">
 <style>
-:root{--navy:#163b63;--blue:#244f78;--ice:#eaf1f7;--pale:#f5f8fb;--ink:#202d3a;--muted:#657789;--line:#dce5ed;--white:#fff;--gold:#d9b978}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-a{color:var(--blue)}button,input,textarea,select{font:inherit}button,.btn{border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:white;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}button:hover,.btn:hover{background:#0e2e50}.btn.light{background:white;color:var(--navy);border:1px solid var(--line)}.btn.gold{background:var(--gold);color:#172b40}
-header{background:var(--navy);color:white;padding:16px 5%;position:sticky;top:0;z-index:5;box-shadow:0 4px 20px #102c4822}
-.nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.brand{font-family:Georgia,serif;font-size:20px;font-weight:bold;line-height:1.2}.brand small{display:block;font:11px Arial;letter-spacing:1.5px;color:#dce8f3;margin-top:5px}.navlinks{display:flex;gap:14px;flex-wrap:wrap}.navlinks a{color:white;text-decoration:none;font-size:13px;font-weight:bold}.navlinks a:hover{text-decoration:underline}
-.hero{background:linear-gradient(110deg,#102f50ee,#163b63c9),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:76px 6% 70px}
-.hero-inner{max-width:1150px;margin:auto}.eyebrow{color:#e7d3a8;letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:bold}.hero h1{font:clamp(36px,6vw,62px)/1.08 Georgia,serif;max-width:760px;margin:14px 0}.hero p{font-size:18px;max-width:620px;color:#edf4fa}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-.container{max-width:1150px;margin:auto;padding:36px 5%}.section{scroll-margin-top:95px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:20px}.section h2{font:32px Georgia,serif;color:var(--navy);margin:0}.section-intro{color:var(--muted);margin:5px 0 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 24px #163b6308}.card h3{margin:0 0 7px;color:var(--navy)}.card p{margin:0 0 14px;color:var(--muted);font-size:14px}.icon{font-size:25px;margin-bottom:8px}.notice{background:var(--ice);border-left:4px solid var(--blue);padding:14px 16px;border-radius:10px;color:#314b63;margin:16px 0}
-.link-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:10px}.link-item{background:white;border:1px solid var(--line);padding:13px 15px;border-radius:12px;text-decoration:none;display:flex;justify-content:space-between;gap:10px}.link-item:hover{background:var(--ice)}.link-item span{color:var(--muted);font-size:12px}
-.community{background:linear-gradient(180deg,#eaf1f7,#f7f9fc)}.community-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:18px}.composer,.post,.sidebox{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:15px}.composer textarea,.field, .composer input{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;margin:6px 0 10px;background:#fff}.composer textarea{min-height:90px;resize:vertical}.rowline{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.rowline input[type=file]{max-width:100%;font-size:12px}.member-pill{background:var(--ice);color:var(--navy);border-radius:30px;padding:7px 12px;font-size:13px;font-weight:bold}.profile{display:flex;align-items:center;gap:10px}.avatar{width:43px;height:43px;border-radius:50%;object-fit:cover;background:var(--ice);border:2px solid white}.post-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.post-meta{font-size:12px;color:var(--muted)}.post-body{white-space:pre-wrap;margin:14px 0}.post-image{width:100%;max-height:390px;object-fit:cover;border-radius:13px;margin:5px 0}.post-actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}.small-btn{background:var(--ice);color:var(--navy);padding:7px 11px;font-size:13px}.comments{margin-top:13px;padding-top:10px;border-top:1px solid var(--line)}.comment{font-size:13px;padding:7px 0;border-bottom:1px solid #edf1f5}.comment-form{display:flex;gap:7px;margin-top:9px}.comment-form input{flex:1;min-width:0;border:1px solid var(--line);border-radius:9px;padding:9px}.sidebox h3{color:var(--navy);margin-top:0}.sidebox p{font-size:13px;color:var(--muted)}.market-tag{display:inline-block;background:#edf4f8;color:var(--blue);padding:4px 9px;border-radius:20px;font-size:11px;margin-bottom:8px}
-footer{background:#102f50;color:#dce7f1;padding:30px 5%;text-align:center;font-size:13px}footer p{margin:5px}
-@media(max-width:760px){.community-layout{grid-template-columns:1fr}.nav{align-items:flex-start}.navlinks{gap:9px}.hero{padding:55px 6%}}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff;font-family:Arial,sans-serif}
+.page{position:relative;width:100%;max-width:1536px;margin:0 auto;line-height:0}
+.page img{display:block;width:100%;height:auto}
+.hotspot{position:absolute;display:block;line-height:normal;text-indent:-9999px;overflow:hidden;background:transparent}
+.hotspot:focus{outline:3px solid #ffcf00;outline-offset:-3px}
+.home{left:29.5%;top:0;width:7%;height:8.5%}
+.jobs-nav{left:37.5%;top:0;width:6%;height:8.5%}
+.universities-nav{left:43.5%;top:0;width:18%;height:8.5%}
+.bursaries-nav{left:61.5%;top:0;width:10%;height:8.5%}
+.market-nav{left:71.5%;top:0;width:10%;height:8.5%}
+.about-nav{left:81.5%;top:0;width:7%;height:8.5%}
+.contact-nav{left:87%;top:0;width:12%;height:8.5%}
+.jobs-card{left:1.5%;top:47.5%;width:24%;height:24%}
+.universities-card{left:26.3%;top:47.5%;width:24%;height:24%}
+.bursaries-card{left:50.3%;top:47.5%;width:24%;height:24%}
+.market-card{left:75%;top:47.5%;width:24%;height:24%}
+.job-list{left:1.5%;top:73.5%;width:38%;height:25%}
+.university-list{left:40.5%;top:73.5%;width:33%;height:25%}
+.quick-links{left:73%;top:73.5%;width:26%;height:25%}
+@media(max-width:600px){.page{width:100%;overflow:hidden}.page img{width:100%}}
 </style>
 </head>
 <body>
-<header><div class="nav">
-  <div class="brand">MATATIELE OPPORTUNITIES HUB<small>ONE COMMUNITY. MANY OPPORTUNITIES.</small></div>
-  <nav class="navlinks">
-    <a href="#jobs">Jobs</a><a href="#study">Study</a><a href="#nsfas">NSFAS</a><a href="#market">Buy & Sell</a><a href="#connect">Let's Connect</a>
-  </nav>
-</div></header>
-
-<section class="hero">
- <div class="hero-inner">
-  <div class="eyebrow">Welcome to Matatiele</div>
-  <h1>Good things happen when we connect.</h1>
-  <p>Find jobs, apply to study, get NSFAS information, support local businesses and share opportunities with your community.</p>
-  <div class="hero-actions"><a class="btn gold" href="#jobs">Find an Opportunity</a><a class="btn light" href="#connect">Join the Community</a></div>
- </div>
-</section>
-
-<main>
-<section class="container section" id="jobs">
- <div class="section-head"><div><h2>Jobs & Learnerships</h2><p class="section-intro">Looking for work? Start here and check the closing dates before applying.</p></div></div>
- <div class="grid">
-  <article class="card"><div class="icon">💼</div><h3>Search for Jobs</h3><p>Look for vacancies across South Africa.</p><a class="btn" target="_blank" rel="noopener" href="https://www.careers24.com/">Find Jobs</a></article>
-  <article class="card"><div class="icon">🎓</div><h3>Learnerships</h3><p>Find training and work experience opportunities.</p><a class="btn" target="_blank" rel="noopener" href="https://www.careerjunction.co.za/">Search Opportunities</a></article>
-  <article class="card"><div class="icon">🏛️</div><h3>Government Jobs</h3><p>Check public service vacancies and official notices.</p><a class="btn" target="_blank" rel="noopener" href="https://www.dpsa.gov.za/">View Vacancies</a></article>
-  <article class="card"><div class="icon">📍</div><h3>Share a Job</h3><p>Know about a real opportunity? Share it with the community below.</p><a class="btn" href="#connect">Share a Post</a></article>
- </div>
-</section>
-
-<section class="container section" id="study">
- <div class="section-head"><div><h2>University Applications</h2><p class="section-intro">Choose a university to visit its official website. Check application dates, fees and entry requirements there.</p></div></div>
- <div class="notice">These are links to the universities' main websites. Look for “Apply” or “Admissions” on each website. Application periods differ.</div>
- <div class="link-list" id="universityList"></div>
- <p class="post-meta">List of South Africa's 26 public universities. Source: Universities South Africa and the Department of Higher Education and Training.</p>
-</section>
-
-<section class="container section" id="nsfas">
- <div class="section-head"><div><h2>NSFAS Applications</h2><p class="section-intro">Need help with student funding? Use the official NSFAS links below.</p></div></div>
- <div class="grid">
-  <article class="card"><div class="icon">📝</div><h3>NSFAS Website</h3><p>Visit the official NSFAS website for updates and information.</p><a class="btn" target="_blank" rel="noopener" href="https://www.nsfas.org.za/">Visit NSFAS</a></article>
-  <article class="card"><div class="icon">📨</div><h3>How to Apply</h3><p>Read the official application steps and requirements.</p><a class="btn" target="_blank" rel="noopener" href="https://www.nsfas.org.za/content/how-to-apply.html">Application Help</a></article>
-  <article class="card"><div class="icon">🏫</div><h3>NSFAS Institutions</h3><p>Check universities and TVET colleges supported by NSFAS.</p><a class="btn" target="_blank" rel="noopener" href="https://www.nsfas.org.za/content/institutions.html">View Institutions</a></article>
- </div>
- <div class="notice">Always use the official NSFAS website. Never share your password, PIN or one-time password with anyone. Application dates can change, so check NSFAS announcements.</div>
-</section>
-
-<section class="container section" id="market">
- <div class="section-head"><div><h2>Buy, Sell & Support Local</h2><p class="section-intro">Have something to sell? Share it with the community. You can also advertise your business or service.</p></div><a class="btn" href="#connect">Post an Item</a></div>
- <div class="grid">
-  <article class="card"><div class="icon">👗</div><h3>Clothes & Fashion</h3><p>Clothes, shoes, bags and accessories.</p></article>
-  <article class="card"><div class="icon">🍰</div><h3>Food & Treats</h3><p>Home baking, meals and food businesses.</p></article>
-  <article class="card"><div class="icon">🛋️</div><h3>Home & Electronics</h3><p>Furniture, phones and household items.</p></article>
-  <article class="card"><div class="icon">🧰</div><h3>Services & Businesses</h3><p>Hair, repairs, cleaning, transport and more.</p></article>
- </div>
- <div class="notice">For everyone's safety, meet sellers in a safe public place where possible. Check items before paying and be careful with deposits.</div>
-</section>
-
-<section class="section community" id="connect">
- <div class="container">
-  <div class="section-head"><div><h2>Matatiele Community — Let's Connect! 💙</h2><p class="section-intro">Say hello, ask a question, share a job, advertise something or celebrate good news.</p></div><span class="member-pill" id="memberCount">👥 0 members on this device</span></div>
-  <div class="community-layout">
-   <div>
-    <div class="composer">
-     <h3 style="margin-top:0;color:var(--navy)">Join the community</h3>
-     <p class="post-meta">Choose a nickname and add a profile picture. No email or password needed for this preview.</p>
-     <input class="field" id="nickname" maxlength="30" placeholder="Your name or nickname">
-     <div class="rowline"><input type="file" id="avatarFile" accept="image/*"><button type="button" id="joinBtn">Join Community</button></div>
-     <div id="joinMessage" class="post-meta"></div>
-    </div>
-    <div class="composer">
-     <h3 style="margin-top:0;color:var(--navy)">What's happening? ✨</h3>
-     <textarea id="postText" placeholder="Write something friendly... Share a job, ask a question or tell us what's for sale."></textarea>
-     <div class="rowline">
-      <select id="postType" class="field" style="width:auto;min-width:145px;margin:0"><option>Community chat</option><option>Job opportunity</option><option>Learnership</option><option>Study / NSFAS</option><option>For sale</option><option>Business advert</option><option>Question</option></select>
-      <input type="file" id="postFile" accept="image/*">
-      <button type="button" class="small-btn" id="emojiBtn">😊 Add emoji</button>
-      <button type="button" class="small-btn" id="recordBtn">🎙️ Record voice note</button>
-      <button type="button" class="small-btn" id="stopBtn" disabled>Stop recording</button>
-      <button type="button" id="postBtn">Post</button>
-     </div>
-     <audio id="voicePreview" controls style="display:none;width:100%;margin-top:10px"></audio>
-     <p class="post-meta" id="recordStatus" aria-live="polite">Voice notes: record up to 30 seconds in this preview.</p>
-     <p class="post-meta">Preview note: images and posts are saved only in this browser until we connect the shared community database.</p>
-    </div>
-    <div id="feed"></div>
-   </div>
-   <aside>
-    <div class="sidebox">
-     <h3>Welcome, neighbour! 👋</h3>
-     <p>This is a space to help one another. Be kind, share real information and respect other members.</p>
-    </div>
-    <div class="sidebox">
-     <h3>Community rules</h3>
-     <p>💙 Be respectful.</p><p>🔎 Check that opportunities are real.</p><p>🔐 Do not post private details or passwords.</p><p>🚫 No scams, bullying or spam.</p><p>🛍️ Be honest when selling items.</p>
-    </div>
-    <div class="sidebox">
-     <h3>What can I share?</h3>
-     <p>Jobs • Learnerships • Bursaries • Questions • Business adverts • Items for sale • Good news</p>
-    </div>
-   </aside>
-  </div>
- </div>
-</section>
+<main class="page" aria-label="Matatiele Opportunities Hub homepage">
+<img src="homepage-design.png" alt="Matatiele Opportunities Hub homepage showing Matatiele town and mountains, with Jobs, University Applications, Bursaries, Buy and Sell, latest jobs, university links and quick links.">
+<a class="hotspot home" href="#home" aria-label="Home">Home</a>
+<a class="hotspot jobs-nav" href="https://www.careers24.com/" aria-label="Jobs">Jobs</a>
+<a class="hotspot universities-nav" href="https://www.dhet.gov.za/" aria-label="University Applications">University Applications</a>
+<a class="hotspot bursaries-nav" href="https://www.nsfas.org.za/" aria-label="Bursaries">Bursaries</a>
+<a class="hotspot market-nav" href="https://wa.me/27730903461?text=Hello%2C%20I%20would%20like%20to%20submit%20a%20Buy%20%26%20Sell%20advert." aria-label="Buy and Sell">Buy and Sell</a>
+<a class="hotspot about-nav" href="#about" aria-label="About">About</a>
+<a class="hotspot contact-nav" href="https://wa.me/27730903461" aria-label="Contact Us">Contact Us</a>
+<a class="hotspot jobs-card" href="https://www.careers24.com/" aria-label="Browse Jobs">Browse Jobs</a>
+<a class="hotspot universities-card" href="https://www.dhet.gov.za/" aria-label="View Universities">View Universities</a>
+<a class="hotspot bursaries-card" href="https://www.nsfas.org.za/" aria-label="Explore Bursaries">Explore Bursaries</a>
+<a class="hotspot market-card" href="https://wa.me/27730903461?text=Hello%2C%20I%20would%20like%20to%20submit%20a%20Buy%20%26%20Sell%20advert." aria-label="Post an Item">Post an Item</a>
+<a class="hotspot job-list" href="https://www.dpsa.gov.za/" aria-label="Latest Job Opportunities">Latest Job Opportunities</a>
+<a class="hotspot university-list" href="https://www.uct.ac.za/" aria-label="Top University Links">Top University Links</a>
+<a class="hotspot quick-links" href="https://www.nsfas.org.za/" aria-label="Quick Links">Quick Links</a>
 </main>
-
-<footer><p><strong>Matatiele Opportunities Hub</strong></p><p>One Community. Many Opportunities. One Digital Gateway.</p><p>Free to use. Always check important details on official websites.</p></footer>
-
-<script>
-const universities = [
-["Cape Peninsula University of Technology","https://www.cput.ac.za/"],
-["Central University of Technology","https://www.cut.ac.za/"],
-["Durban University of Technology","https://www.dut.ac.za/"],
-["Mangosuthu University of Technology","https://www.mut.ac.za/"],
-["Nelson Mandela University","https://www.mandela.ac.za/"],
-["North-West University","https://www.nwu.ac.za/"],
-["Rhodes University","https://www.ru.ac.za/"],
-["Sefako Makgatho Health Sciences University","https://www.smu.ac.za/"],
-["Sol Plaatje University","https://www.spu.ac.za/"],
-["Stellenbosch University","https://www.sun.ac.za/"],
-["Tshwane University of Technology","https://www.tut.ac.za/"],
-["University of Cape Town","https://www.uct.ac.za/"],
-["University of Fort Hare","https://www.ufh.ac.za/"],
-["University of the Free State","https://www.ufs.ac.za/"],
-["University of Johannesburg","https://www.uj.ac.za/"],
-["University of KwaZulu-Natal","https://www.ukzn.ac.za/"],
-["University of Limpopo","https://www.ul.ac.za/"],
-["University of Mpumalanga","https://www.ump.ac.za/"],
-["University of Pretoria","https://www.up.ac.za/"],
-["University of South Africa (UNISA)","https://www.unisa.ac.za/"],
-["University of the Western Cape","https://www.uwc.ac.za/"],
-["University of the Witwatersrand","https://www.wits.ac.za/"],
-["University of Venda","https://www.univen.ac.za/"],
-["University of Zululand","https://www.unizulu.ac.za/"],
-["Vaal University of Technology","https://www.vut.ac.za/"],
-["Walter Sisulu University","https://www.wsu.ac.za/"]
-];
-document.getElementById("universityList").innerHTML = universities.map(([name,url]) =>
- `<a class="link-item" href="${url}" target="_blank" rel="noopener"><strong>${name}</strong><span>Official website ↗</span></a>`
-).join("");
-
-const STORE="matatieleHubPreviewV2";
-let data={profile:null,posts:[]};
-let mediaRecorder=null, recordedChunks=[], recordedVoice=null, recordTimer=null;
-try{data=JSON.parse(localStorage.getItem(STORE))||data}catch(e){}
-function save(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){alert("This browser storage is full. Try a smaller image.")}}
-function safe(text){return String(text).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function readImage(file,callback){if(!file){callback(null);return}if(!file.type.startsWith("image/")){alert("Please choose an image file.");callback(null);return}if(file.size>700000){alert("Please choose an image smaller than 700 KB for this preview.");callback(null);return}const r=new FileReader();r.onload=()=>callback(r.result);r.readAsDataURL(file)}
-function updateMembers(){document.getElementById("memberCount").textContent=data.profile?"👥 1 member on this device":"👥 0 members on this device"}
-function join(){const name=document.getElementById("nickname").value.trim();if(!name){alert("Please enter a name or nickname.");return}readImage(document.getElementById("avatarFile").files[0],img=>{data.profile={name,avatar:img||null};save();updateMembers();document.getElementById("joinMessage").textContent="Welcome, "+name+"! You're in this preview.";render()})}
-document.getElementById("joinBtn").addEventListener("click",join);
-document.getElementById("emojiBtn").addEventListener("click",()=>{const t=document.getElementById("postText");t.value+=" 😊 💙";t.focus()});
-document.getElementById("recordBtn").addEventListener("click",async()=>{
- if(!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder){
-  alert("Voice recording is not supported in this browser. Try opening the website in a recent browser over HTTPS.");return;
- }
- try{
-  const stream=await navigator.mediaDevices.getUserMedia({audio:true});
-  recordedChunks=[];recordedVoice=null;
-  mediaRecorder=new MediaRecorder(stream);
-  mediaRecorder.ondataavailable=e=>{if(e.data.size)recordedChunks.push(e.data)};
-  mediaRecorder.onstop=()=>{
-   const blob=new Blob(recordedChunks,{type:mediaRecorder.mimeType||"audio/webm"});
-   if(blob.size>900000){alert("That voice note is too large for this preview. Please record a shorter one.");recordedVoice=null;}
-   else{
-    const reader=new FileReader();reader.onload=()=>{recordedVoice=reader.result;const preview=document.getElementById("voicePreview");preview.src=recordedVoice;preview.style.display="block";document.getElementById("recordStatus").textContent="Voice note ready. Listen before posting."};reader.readAsDataURL(blob);
-   }
-   stream.getTracks().forEach(track=>track.stop());
-   document.getElementById("recordBtn").disabled=false;document.getElementById("stopBtn").disabled=true;
-   clearTimeout(recordTimer);
-  };
-  mediaRecorder.start();
-  document.getElementById("recordBtn").disabled=true;document.getElementById("stopBtn").disabled=false;
-  document.getElementById("recordStatus").textContent="Recording... maximum 30 seconds.";
-  recordTimer=setTimeout(()=>{if(mediaRecorder?.state==="recording")mediaRecorder.stop()},30000);
- }catch(err){alert("Microphone access was not allowed. Please allow microphone access in your browser settings.");}
-});
-document.getElementById("stopBtn").addEventListener("click",()=>{if(mediaRecorder?.state==="recording")mediaRecorder.stop()});
-document.getElementById("postBtn").addEventListener("click",()=>{
- if(!data.profile){alert("Join the community first by choosing a nickname.");return}
- const text=document.getElementById("postText").value.trim(),file=document.getElementById("postFile").files[0],type=document.getElementById("postType").value;
- if(!text&&!file&&!recordedVoice){alert("Write something, choose a picture or record a voice note.");return}
- const add=img=>{data.posts.unshift({id:Date.now()+Math.random(),text,type,image:img,voice:recordedVoice,author:data.profile.name,avatar:data.profile.avatar,views:0,likes:0,comments:[]});save();document.getElementById("postText").value="";document.getElementById("postFile").value="";document.getElementById("voicePreview").removeAttribute("src");document.getElementById("voicePreview").style.display="none";document.getElementById("recordStatus").textContent="Voice notes: record up to 30 seconds in this preview.";recordedVoice=null;render()}
- if(file)readImage(file,add);else add(null)
-});
-function render(){
- updateMembers();const feed=document.getElementById("feed");
- if(!data.posts.length){feed.innerHTML='<div class="card"><h3>Your community feed will appear here 💬</h3><p>Be the first to say hello or share an opportunity!</p></div>';return}
- feed.innerHTML=data.posts.map(p=>`<article class="post">
-  <div class="post-top"><div class=
+</body>
+  </html>
